@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0F1A"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sheru AI Settings"
+            android:textColor="#00E5FF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchLockScreen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Listen on Lock Screen &amp; Auto-Start"
+            android:textColor="#ECEFF1" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchAutoLang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Auto-Detect Language (Hindi / English)"
+            android:textColor="#ECEFF1" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchWhatsAppAutoSend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Auto-Send WhatsApp Messages (Accessibility)"
+            android:textColor="#ECEFF1" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchNotifReader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Read Incoming WhatsApp &amp; Calls Aloud"
+            android:textColor="#ECEFF1" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchOfflineVosk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Force 100% Offline Voice (Vosk)"
+            android:textColor="#ECEFF1" />
+
+        <EditText
+            android:id="@+id/etApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="Optional Online Gemini / OpenAI API Key"
+            android:inputType="textPassword"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#78909C" />
+
+        <TextView
+            android:id="@+id/tvVoskStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:textColor="#1DE9B6"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnDownloadVosk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Download Offline Hindi Voice (Vosk ~42 MB)" />
+
+        <Button
+            android:id="@+id/btnAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Enable Accessibility (Auto-Send &amp; Scroll)" />
+
+        <Button
+            android:id="@+id/btnNotifAccess"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Enable Notification &amp; Call Reader" />
+
+        <Button
+            android:id="@+id/btnOverlayPerm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Allow Lock/Home Screen Launch (Overlay)" />
+
+        <Button
+            android:id="@+id/btnBatteryOpt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Disable Battery Optimization (All Devices)" />
+
+        <Button
+            android:id="@+id/btnOemAutostart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Open Xiaomi / Vivo / Oppo Autostart" />
+
+        <Button
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Save Settings" />
+    </LinearLayout>
+</ScrollView>

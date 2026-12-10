@@ -1,0 +1,3 @@
+-keep class com.sheru.ai.nativeengine.** { *; }
+-keep class org.vosk.** { *; }
+-keep class com.sun.jna.** { *; }

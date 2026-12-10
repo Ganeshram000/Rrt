@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Sheru AI</string>
+    <string name="accessibility_service_description">Sheru AI uses Accessibility to auto-tap WhatsApp Send when you command it and perform hands-free scroll, back, home, and click actions.</string>
+</resources>
